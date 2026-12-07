@@ -35,6 +35,10 @@ function overdue(tasks, now) {
 //   không có việc nào thì ghi ''.
 const cases = [
   ['A 09:00 07/12', new Date(2026, 11, 7, 9, 0), 'T2,T4,T6'],
+  ['B 05:00 07/12', new Date(2026, 11, 7, 5, 0), 'T2,T4,T6'],
+  ['C 09:00 31/12', new Date(2026, 11, 31, 9, 0), 'T7'],
+  ['D 09:00 09/12', new Date(2026, 11, 9, 9, 0), ''],
+  ['E 09:00 06/12', new Date(2026, 11, 6, 9, 0), 'T1,T2'],
 ];
 
 module.exports = { tasks, cases };
